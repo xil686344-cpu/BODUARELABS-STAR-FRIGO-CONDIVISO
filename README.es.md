@@ -6,9 +6,9 @@
 
 Alimentos compartidos para familias y oficinas: cajas (casa, oficina), cantidades, avisos de caducidad, quién coge qué. Sin conexión.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-es.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-es.png)
 
 ## Cómo funciona
 
