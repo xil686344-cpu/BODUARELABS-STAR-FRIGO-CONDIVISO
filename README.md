@@ -9,9 +9,9 @@ Shared foods for families, communities and small offices: boxes
 Offline-first for PC, Mac, iOS and Android. No accounts, no cloud:
 each device keeps its own `frigo-condiviso.json`.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-en.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-en.png)
 
 ## How it works
 
