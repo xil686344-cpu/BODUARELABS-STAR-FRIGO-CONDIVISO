@@ -9,9 +9,9 @@ Alimenti condivisi per famiglie, comunità e piccoli uffici: contenitori
 Offline-first per PC, Mac, iOS e Android. Niente account, niente cloud:
 ogni dispositivo tiene il suo `frigo-condiviso.json`.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-it.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-it.png)
 
 ## Come funziona
 
