@@ -6,9 +6,9 @@
 
 Geteilte Lebensmittel für Familien und Büros: Boxen (Haus, Büro), Mengen, Ablaufwarnungen, wer nimmt was. Offline.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-de.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-de.png)
 
 ## Wie es funktioniert
 
