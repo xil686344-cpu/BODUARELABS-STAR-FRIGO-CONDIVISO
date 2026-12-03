@@ -6,9 +6,9 @@
 
 Aliments partagés pour familles et bureaux : boîtes (maison, bureau), quantités, alertes de péremption, qui prend quoi. Hors-ligne.
 
-![demo](docs/demo.gif)
+![demo](docs/demo-fr.gif)
 
-![screenshot](docs/screenshot.png)
+![screenshot](docs/screenshot-fr.png)
 
 ## Comment ça marche
 
