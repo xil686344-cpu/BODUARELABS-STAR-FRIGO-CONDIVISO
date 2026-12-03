@@ -1,0 +1,7 @@
+{
+  "boxes": ["casa", "ufficio"],
+  "seed": [
+    {"id": "latte-1", "name": "Latte", "qty": "1 L", "expiry": "2026-12-06", "owner": "", "box": "casa"},
+    {"id": "yogurt-2", "name": "Yogurt bianco x4", "qty": "4 vasetti", "expiry": "2026-12-04", "owner": "", "box": "ufficio"}
+  ]
+}
